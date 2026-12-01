@@ -323,3 +323,12 @@ DOMAIN-SUFFIX,linksys.com
 
 # 本机回环：仅 127.0.0.1
 IP-CIDR,127.0.0.1/32,no-resolve
+
+# Ubuntu / Canonical、Ollama、Tailscale 与指定 Cloudflare Tunnel 域名
+DOMAIN-SUFFIX,ubuntu.com
+DOMAIN-SUFFIX,canonical.com
+DOMAIN-SUFFIX,ollama.ai
+DOMAIN-SUFFIX,tailscale.io
+DOMAIN-SUFFIX,ts.net
+DOMAIN-SUFFIX,tailscale.com
+DOMAIN-SUFFIX,quic.cftunnel.com
