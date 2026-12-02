@@ -323,3 +323,58 @@ DOMAIN-SUFFIX,linksys.com
 
 # 本机回环：仅 127.0.0.1
 IP-CIDR,127.0.0.1/32,no-resolve
+
+# 从本机 DIRECT 域名规则补充；用途核对日期：2026-12-02
+# 直连按用户选择，不表示服务位于国内。未知用途明确标注。
+
+# Ubuntu 官方发行镜像下载（ISO 等）；仅发布站
+# 来源/核查地址：https://releases.ubuntu.com/
+DOMAIN-SUFFIX,releases.ubuntu.com
+
+# 用途未核实：官网无法访问，公开资料不足；按用户指定直连
+# 来源/核查地址：https://trojanflare.one/
+DOMAIN-SUFFIX,trojanflare.one
+
+# 网易公司官网及旗下该域名服务
+# 来源/核查地址：https://www.netease.com/
+DOMAIN-SUFFIX,netease.com
+
+# LowEndTalk：VPS、服务器与主机服务讨论社区
+# 来源/核查地址：https://lowendtalk.com/
+DOMAIN-SUFFIX,lowendtalk.com
+
+# ModelScope 魔搭：模型、数据集与 AI 开发社区
+# 来源/核查地址：https://modelscope.cn/
+DOMAIN-SUFFIX,modelscope.cn
+
+# SEAGM：游戏充值、点卡和数字商品平台
+# 来源/核查地址：https://corp.seagm.com/about/
+DOMAIN-SUFFIX,seagm.com
+
+# EODHD：金融行情、历史数据与基本面数据 API
+# 来源/核查地址：https://eodhd.com/about
+DOMAIN-SUFFIX,eodhd.com
+
+# 酷壳：陈皓创办的编程与技术博客
+# 来源/核查地址：https://coolshell.cn/about
+DOMAIN-SUFFIX,coolshell.cn
+
+# Ollama 历史网站域名；当前官网为 ollama.com，本条仅匹配原指定主机
+# 来源/核查地址：https://ollama.com/
+DOMAIN,ollama.ai
+
+# Tailscale 设备与 tailnet 域名，含 MagicDNS 名称
+# 来源/核查地址：https://ts.net/
+DOMAIN-SUFFIX,ts.net
+
+# Tailscale 官方使用的服务域名；官方网络允许列表包含此后缀
+# 来源/核查地址：https://tailscale.com/docs/reference/troubleshooting/network-configuration/tailscale-domains-sites-unreachable
+DOMAIN-SUFFIX,tailscale.io
+
+# Tailscale 官网、文档、管理控制台及该后缀服务
+# 来源/核查地址：https://tailscale.com/
+DOMAIN-SUFFIX,tailscale.com
+
+# Cloudflare Tunnel QUIC 连接相关域名；按用户指定匹配该后缀
+# 来源/核查地址：https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/configure-tunnels/tunnel-with-firewall/
+DOMAIN-SUFFIX,quic.cftunnel.com
